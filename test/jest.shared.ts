@@ -3,6 +3,7 @@ export default {
     rootDir: '..',
     testEnvironment: 'node',
     moduleNameMapper: {
+      '^@contentModule/(.*)$': '<rootDir>/src/module/content/$1',
       '^@src/(.*)$': '<rootDir>/src/$1',
       '^@database/(.*)$': '<rootDir>/database/$1',
       '^@testInfra/(.*)$': '<rootDir>/test/$1',
