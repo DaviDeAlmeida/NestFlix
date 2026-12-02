@@ -42,7 +42,7 @@ describe('VideoUploadController (e2e)', () => {
   });
 
   afterAll(async () => {
-    module.close();
+    await module.close();
     fs.rmSync('./uploads', { recursive: true, force: true });
   });
 
