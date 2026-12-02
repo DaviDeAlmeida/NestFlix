@@ -1,7 +1,7 @@
 import {
     configSchema,
     environmentSchema,
-  } from '@contentModule/infra/module/config/util/config.schema';
+  } from '@sharedModules/config/util/config.schema';
   import { z } from 'zod';
   
   export type Environment = z.infer<typeof environmentSchema>;
